@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SENA | Pasaporte al Conocimiento – Formación virtual</title>
+<meta name="description" content="Tu próximo destino es el conocimiento. Elige tu área de formación virtual del SENA y activa tu pasaporte.">
+<meta name="theme-color" content="#1F2853">
+<link rel="icon" href="assets/logosena.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hombre.webp">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- Filtro de tinta para los sellos -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="tinta" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" seed="4" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.7 1.8" result="m"/>
+    <feComposite in="SourceGraphic" in2="m" operator="in"/>
+  </filter>
+</svg>
+
+<!-- Encabezado común a las dos ventanas -->
+<header class="top">
+  <a class="logo" href="#inicio" data-ir="1" aria-label="SENA – Inicio"><img src="assets/logosena.jpeg" alt="SENA" width="835" height="835"></a>
+  <nav class="menu" aria-label="Navegación principal">
+    <a href="#inicio" data-ir="1" class="activo" aria-current="page">INICIO</a>
+    <a href="#destinos" data-ir="2">DESTINOS</a>
+  </nav>
+</header>
+
+<main id="escena">
+<!-- =================== VENTANA 1: PORTADA =================== -->
+<section id="pantalla-1" class="pantalla activa" aria-label="Portada">
+  <div class="banda-bandera" aria-hidden="true"></div>
+  <div class="mitad-azul" aria-hidden="true"></div>
+  <div class="sena-fondo" aria-hidden="true">SENA</div>
+
+  <div class="estela" aria-hidden="true">
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M24 100 C 29 70, 36 40, 47 4" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="6 6" vector-effect="non-scaling-stroke"/></svg>
+  </div>
+  <img class="avion avion-1" src="assets/avion.webp" alt="" width="464" height="233" aria-hidden="true">
+
+  <div class="hombre">
+    <img src="assets/hombre.webp" alt="Aprendiz sonriente mostrando su Pasaporte al Conocimiento del SENA" width="520" height="795">
+    <div class="zona-pasaporte" aria-hidden="true">
+      <span class="sello redondo azul"  data-t1="SENA · FORMACIÓN VIRTUAL" data-t2="DESTINO"></span>
+      <span class="sello redondo verde" data-t1="OPORTUNIDADES · SENA" data-t2="LISTO"></span>
+      <img class="sello s-orig" src="assets/sello-aprobado.webp" alt="" width="310" height="127">
+    </div>
+  </div>
+  <img class="mujer" src="assets/mujer.webp" alt="Aprendiz sonriendo con su mochila" width="365" height="450">
+
+  <div class="texto">
+    <div class="etiqueta-pasaporte"><span>Pasaporte al</span><b>CONOCIMIENTO</b><i class="franja"><u></u><u></u><u></u></i></div>
+    <h1>TU PRÓXIMO DESTINO ES EL CONOCIMIENTO</h1>
+    <p class="sub">Explora nuevas oportunidades, adquiere conocimientos y prepárate para construir un futuro lleno de posibilidades con la formación virtual del SENA.</p>
+    <a href="#destinos" data-ir="2" class="btn-principal"><span>DESCUBRIR MIS DESTINOS</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <p class="mini">Formación Complementaria Virtual</p>
+  </div>
+</section>
+
+<!-- =================== VENTANA 2: DESTINOS =================== -->
+<section id="pantalla-2" class="pantalla" aria-label="Destinos de formación" aria-hidden="true" inert>
+  <div class="banda-bandera" aria-hidden="true"></div>
+  <div class="franja-azul" aria-hidden="true"></div>
+  <img class="avion avion-2" src="assets/avion2.webp" alt="" width="463" height="219" aria-hidden="true">
+
+  <div class="cabeza-2">
+    <h2>ELIGE TU PRÓXIMO DESTINO</h2>
+    <p class="sub">Cinco caminos de aprendizaje, nuevas habilidades y un mundo de oportunidades para ti.</p>
+  </div>
+
+  <div class="tarjetas">
+    <article class="tarjeta" data-familia="contabilidad" style="--a:#1f9d55;--b:#f2b705;--h:#1F2853">
+      <div class="arte"><svg viewBox="0 0 240 130" role="img" aria-label="Calculadora, monedas y gráfica de crecimiento">
+        <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f9d55"/><stop offset="1" stop-color="#0f4d4a"/></linearGradient></defs>
+        <rect width="240" height="130" fill="url(#g1)"/>
+        <path d="M0 105 L40 88 L75 96 L120 60 L160 70 L232 24" fill="none" stroke="#f2b705" stroke-width="3" stroke-linecap="round" opacity=".85"/><path d="M222 12l16 6-14 16z" fill="#f2b705" opacity=".85"/>
+        <g fill="#fff" opacity=".16"><rect x="12" y="70" width="14" height="45"/><rect x="32" y="55" width="14" height="60"/><rect x="52" y="82" width="14" height="33"/></g>
+        <g transform="translate(78 18)"><rect width="62" height="88" rx="9" fill="#fff"/><rect x="8" y="9" width="46" height="18" rx="4" fill="#1F2853"/><text x="50" y="23" font-size="12" font-weight="700" fill="#f2b705" text-anchor="end" font-family="Work Sans,sans-serif">$ 1.250</text><g fill="#1f9d55"><circle cx="15" cy="42" r="5"/><circle cx="31" cy="42" r="5"/><circle cx="47" cy="42" r="5"/><circle cx="15" cy="58" r="5"/><circle cx="31" cy="58" r="5"/><circle cx="47" cy="58" r="5"/><circle cx="15" cy="74" r="5"/><circle cx="31" cy="74" r="5"/></g><rect x="41" y="69" width="12" height="10" rx="5" fill="#f2b705"/></g>
+        <g transform="translate(160 60)"><ellipse cx="22" cy="48" rx="22" ry="8" fill="#c58f00"/><ellipse cx="22" cy="42" rx="22" ry="8" fill="#f2b705"/><ellipse cx="22" cy="34" rx="22" ry="8" fill="#c58f00"/><ellipse cx="22" cy="28" rx="22" ry="8" fill="#f2b705"/><circle cx="34" cy="2" r="17" fill="#ffd54a" stroke="#c58f00" stroke-width="3"/><text x="34" y="9" font-size="20" font-weight="700" fill="#8a6200" text-anchor="middle" font-family="Work Sans,sans-serif">$</text></g>
+        <g transform="translate(20 12)" fill="none" stroke="#fff" stroke-width="2" opacity=".8"><rect width="34" height="42" rx="3"/><path d="M7 12h20M7 20h20M7 28h12"/></g>
+      </svg></div>
+      <h3>Contabilidad y Finanzas</h3><i class="linea"></i>
+      <p>Descubre el mundo financiero, fortalece tus conocimientos contables y desarrolla habilidades para analizar, planificar y gestionar recursos.</p>
+      <a class="btn-activar" href="#" target="_blank" rel="noopener noreferrer" data-familia="contabilidad"><b>ACTIVAR MI PASAPORTE</b><small>IR A INSCRIPCIÓN</small></a>
+    </article>
+
+    <article class="tarjeta" data-familia="gestion" style="--a:#1d6fd6;--b:#14b8c4;--h:#0e7c86">
+      <div class="arte"><svg viewBox="0 0 240 130" role="img" aria-label="Equipo de trabajo y diagrama de gestión">
+        <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d6fd6"/><stop offset="1" stop-color="#14b8c4"/></linearGradient></defs>
+        <rect width="240" height="130" fill="url(#g2)"/>
+        <path d="M120 36v12M60 62V48h120v14M120 48v14" fill="none" stroke="#fff" stroke-width="2.5" opacity=".9"/>
+        <g fill="#fff"><rect x="96" y="12" width="48" height="24" rx="6"/><rect x="38" y="60" width="44" height="22" rx="6" opacity=".9"/><rect x="158" y="60" width="44" height="22" rx="6" opacity=".9"/><rect x="98" y="60" width="44" height="22" rx="6" opacity=".9"/></g>
+        <g fill="#1F2853"><circle cx="120" cy="24" r="6"/><circle cx="60" cy="71" r="5"/><circle cx="120" cy="71" r="5"/><circle cx="180" cy="71" r="5"/></g>
+        <circle cx="58" cy="104" r="11" fill="#fff"/><path d="M38 130c0-14 9-20 20-20s20 6 20 20z" fill="#fff"/><circle cx="120" cy="100" r="13" fill="#ffd23f"/><path d="M96 130c0-17 11-24 24-24s24 7 24 24z" fill="#ffd23f"/><circle cx="182" cy="104" r="11" fill="#fff"/><path d="M162 130c0-14 9-20 20-20s20 6 20 20z" fill="#fff"/>
+        <path d="M214 14l4 9 10 1-8 6 3 10-9-6-9 6 3-10-8-6 10-1z" fill="#ffd23f"/>
+      </svg></div>
+      <h3>Gestión Organizacional</h3><i class="linea"></i>
+      <p>Desarrolla competencias para liderar equipos, gestionar organizaciones, fortalecer relaciones laborales y mejorar procesos administrativos.</p>
+      <a class="btn-activar" href="#" target="_blank" rel="noopener noreferrer" data-familia="gestion"><b>ACTIVAR MI PASAPORTE</b><small>IR A INSCRIPCIÓN</small></a>
+    </article>
+
+    <article class="tarjeta" data-familia="mercadeo" style="--a:#ff7a1a;--b:#7b3fe4;--h:#4b22a8">
+      <div class="arte"><svg viewBox="0 0 240 130" role="img" aria-label="Comercio electrónico, publicidad y logística">
+        <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a1a"/><stop offset="1" stop-color="#7b3fe4"/></linearGradient></defs>
+        <rect width="240" height="130" fill="url(#g3)"/>
+        <g fill="none" stroke="#fff" stroke-width="2" opacity=".35"><circle cx="196" cy="44" r="30"/><ellipse cx="196" cy="44" rx="12" ry="30"/><path d="M166 44h60"/></g>
+        <g transform="translate(20 24)"><path d="M0 8h16l10 42h46l8-32H20" fill="#fff"/><circle cx="34" cy="64" r="7" fill="#fff"/><circle cx="64" cy="64" r="7" fill="#fff"/><rect x="30" y="22" width="14" height="14" rx="2" fill="#ffd23f"/><rect x="48" y="24" width="14" height="12" rx="2" fill="#4cc3ff"/></g>
+        <g transform="translate(116 58)"><path d="M0 14v18h14l32 16V-2L14 14z" fill="#ffd23f"/><path d="M52 8c8 6 8 22 0 28" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g>
+        <g transform="translate(142 8)"><rect width="46" height="30" rx="8" fill="#fff"/><path d="M12 30l-2 10 12-10z" fill="#fff"/><path d="M14 16l6 6 12-12" fill="none" stroke="#ff7a1a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+        <g transform="translate(190 88)"><rect width="30" height="26" rx="3" fill="#fff"/><path d="M0 8h30M15 0v8" stroke="#ff7a1a" stroke-width="3"/></g>
+        <path d="M14 120h212" stroke="#fff" stroke-width="2" stroke-dasharray="4 5" opacity=".5"/>
+      </svg></div>
+      <h3>Mercadeo y Logística</h3><i class="linea"></i>
+      <p>Explora el marketing digital, los negocios electrónicos y los procesos logísticos para impulsar ideas y oportunidades comerciales.</p>
+      <a class="btn-activar" href="#" target="_blank" rel="noopener noreferrer" data-familia="mercadeo"><b>ACTIVAR MI PASAPORTE</b><small>IR A INSCRIPCIÓN</small></a>
+    </article>
+
+    <article class="tarjeta" data-familia="ofimatica" style="--a:#1450ff;--b:#12d0f0;--h:#0a2a9a">
+      <div class="arte"><svg viewBox="0 0 240 130" role="img" aria-label="Computador, hoja de cálculo y documentos digitales">
+        <defs><linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1450ff"/><stop offset="1" stop-color="#12d0f0"/></linearGradient></defs>
+        <rect width="240" height="130" fill="url(#g4)"/>
+        <path d="M40 40a16 16 0 0 1 4-31 22 22 0 0 1 42 4 14 14 0 0 1-2 27z" transform="translate(150 4) scale(.7)" fill="#fff" opacity=".9"/>
+        <g transform="translate(46 16)"><rect width="128" height="84" rx="8" fill="#fff"/><rect x="7" y="7" width="114" height="64" rx="3" fill="#0b2a7a"/><path d="M7 21h114M7 35h114M7 49h114M7 63h114M36 7v64M66 7v64M96 7v64" stroke="#4cc3ff" stroke-width="1" opacity=".8"/><rect x="38" y="23" width="26" height="10" fill="#12d0f0"/><rect x="68" y="37" width="26" height="10" fill="#ffd23f"/><rect x="10" y="51" width="24" height="10" fill="#3ddc97"/><path d="M-10 94h148l-8 12H-2z" fill="#e8eefc"/></g>
+        <g transform="translate(178 44) rotate(8)"><rect width="42" height="54" rx="4" fill="#fff"/><path d="M9 14h24M9 24h24M9 34h15" stroke="#1450ff" stroke-width="3" stroke-linecap="round"/></g>
+        <g transform="translate(14 40)"><rect width="30" height="30" rx="5" fill="#fff"/><path d="M6 24V12M13 24V6M20 24v-9M26 24v-5" stroke="#1450ff" stroke-width="4" stroke-linecap="round"/></g>
+        <path d="M150 80l5 22 6-8 8 12 5-3-8-12 10-1z" fill="#1F2853" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+      </svg></div>
+      <h3>Ofimática</h3><i class="linea"></i>
+      <p>Fortalece tus habilidades digitales y domina herramientas tecnológicas que facilitan la productividad y la gestión de información.</p>
+      <a class="btn-activar" href="#" target="_blank" rel="noopener noreferrer" data-familia="ofimatica"><b>ACTIVAR MI PASAPORTE</b><small>IR A INSCRIPCIÓN</small></a>
+    </article>
+
+    <article class="tarjeta" data-familia="salud" style="--a:#14b8a6;--b:#3ddc97;--h:#0b6b62">
+      <div class="arte"><svg viewBox="0 0 240 130" role="img" aria-label="Cruz de salud, corazón y atención humanizada">
+        <defs><linearGradient id="g5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#3ddc97"/></linearGradient></defs>
+        <rect width="240" height="130" fill="url(#g5)"/>
+        <g fill="#fff" opacity=".22"><circle cx="30" cy="30" r="22"/><circle cx="215" cy="100" r="28"/></g>
+        <g transform="translate(86 14)"><circle cx="34" cy="50" r="46" fill="#fff"/><path d="M28 24h12v20h20v12H40v20H28V56H8V44h20z" fill="#14b8a6"/></g>
+        <g transform="translate(18 66)"><path d="M26 44C4 30 0 14 12 6c8-5 14 0 14 0s6-5 14 0c12 8 8 24-14 38z" fill="#fff"/><path d="M6 26h12l5-9 7 17 5-8h10" fill="none" stroke="#e5484d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+        <g transform="translate(178 14)"><path d="M26 0l26 9v18c0 18-12 28-26 34C12 55 0 45 0 27V9z" fill="#fff"/><path d="M14 30l9 9 16-18" fill="none" stroke="#14b8a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+        <circle cx="196" cy="100" r="9" fill="#fff"/><path d="M180 130c0-12 7-17 16-17s16 5 16 17z" fill="#fff"/>
+      </svg></div>
+      <h3>Salud</h3><i class="linea"></i>
+      <p>Adquiere conocimientos orientados al bienestar, la prevención, la atención humanizada y el cuidado integral de las personas.</p>
+      <a class="btn-activar" href="#" target="_blank" rel="noopener noreferrer" data-familia="salud"><b>ACTIVAR MI PASAPORTE</b><small>IR A INSCRIPCIÓN</small></a>
+    </article>
+  </div>
+
+  <div class="sellos-2" aria-hidden="true">
+    <span class="sello redondo rojo"     data-t1="DESTINO APROBADO · SENA" data-t2="DESTINO"></span>
+    <span class="sello redondo azul"     data-t1="FORMACIÓN VIRTUAL · SENA" data-t2="FORMACIÓN"></span>
+    <span class="sello redondo verde"    data-t1="NUEVA OPORTUNIDAD · SENA" data-t2="OPORTUNIDAD"></span>
+    <span class="sello redondo amarillo" data-t1="NUEVO DESTINO · SENA" data-t2="NUEVO"></span>
+  </div>
+  <div class="certificados" aria-hidden="true">
+    <img src="assets/certificados.webp" alt="" width="600" height="520" loading="lazy">
+  </div>
+</section>
+</main>
+<script src="js/script.js"></script>
+</body>
+</html>
